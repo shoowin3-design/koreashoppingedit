@@ -51,4 +51,17 @@ All Daiso photographs were downloaded from Wikimedia Commons, resized to a 1600 
 | `dutyfree-t1-exterior.webp` | [File:20260909 인천공항 제1터미널.jpg](https://commons.wikimedia.org/wiki/File:20260909_%EC%9D%B8%EC%B2%9C%EA%B3%B5%ED%95%AD_%EC%A0%9C1%ED%84%B0%EB%AF%B8%EB%84%90.jpg) | Twotwo2019 | CC BY 4.0 |
 | `shopping-street-stall.webp` | [File:Myeongdong 20150428 02 (17895965376).jpg](https://commons.wikimedia.org/wiki/File:Myeongdong_20150428_02_(17895965376).jpg) | Korea.net (Republic of Korea) | CC BY-SA 2.0 |
 
+## Article 3 — Korean souvenirs guide (`souvenir-*.webp`)
+
+| File | Source page (Wikimedia Commons) | Author | Licence |
+| --- | --- | --- | --- |
+| `souvenir-shop-seoul.webp` | [File:Wedding Ducks in a Souvenir Store in Seoul.jpg](https://commons.wikimedia.org/wiki/File:Wedding_Ducks_in_a_Souvenir_Store_in_Seoul.jpg) | Rystheguy | CC BY-SA 3.0 |
+| `souvenir-kimchi-jars.webp` | [File:Kimchi in jar.jpg](https://commons.wikimedia.org/wiki/File:Kimchi_in_jar.jpg) | Shisma | CC BY 4.0 |
+| `souvenir-gim-shop.webp` | [File:Korean kim (seaweed) in a shop.jpg](https://commons.wikimedia.org/wiki/File:Korean_kim_(seaweed)_in_a_shop.jpg) | Piotrus | CC BY-SA 4.0 |
+| `souvenir-hangwa-stall.webp` | [File:Korean hangwa-Yakgwa-Yugwa-Tea-01.jpg](https://commons.wikimedia.org/wiki/File:Korean_hangwa-Yakgwa-Yugwa-Tea-01.jpg) | Amsikle | CC BY-SA 2.0 |
+| `souvenir-hanji-insadong.webp` | [File:Seoul-Insadong-Papers.jpg](https://commons.wikimedia.org/wiki/File:Seoul-Insadong-Papers.jpg) | jared | CC BY 2.0 |
+| `souvenir-najeon-box.webp` | [File:팔각나전함.jpg](https://commons.wikimedia.org/wiki/File:%ED%8C%94%EA%B0%81%EB%82%98%EC%A0%84%ED%95%A8.jpg) | Grampus | CC BY-SA 3.0 |
+| `souvenir-national-museum.webp` | [File:Exterior of the National Museum of Korea in Seoul.jpg](https://commons.wikimedia.org/wiki/File:Exterior_of_the_National_Museum_of_Korea_in_Seoul.jpg) | Ethan Doyle White | CC BY-SA 4.0 |
+| `souvenir-incheon-departure.webp` | [File:Incheon International Airport Terminal 1 Departure.jpg](https://commons.wikimedia.org/wiki/File:Incheon_International_Airport_Terminal_1_Departure.jpg) | Arne Müseler | CC BY-SA 3.0 de |
+
 Note: the resized WebP files derived from CC BY-SA originals are adaptations shared under the same licence.

@@ -38,6 +38,20 @@
       date: '2026-12-25T13:00:00+09:00',
       displayDate: '25 December 2026',
       readTime: '16 min read'
+    },
+    {
+      slug: 'best-korean-souvenirs-customs-packing-guide.html',
+      category: 'souvenirs',
+      categoryLabel: 'Souvenirs',
+      kicker: 'Souvenirs & customs',
+      title: 'Best Korean Souvenirs to Bring Home: Customs Rules, Packing Tips & Where to Buy',
+      shortTitle: 'Korean souvenirs guide',
+      excerpt: 'What Korean souvenirs are worth buying and what will be taken at the airport — Incheon\'s 100 ml rule for kimchi and pastes, the 2026 US, EU, Australian and Japanese import rules for food, and where to buy gim, hangwa, hanji, najeonchilgi and MU:DS goods in Seoul.',
+      image: 'images/souvenir-shop-seoul.webp',
+      imageAlt: 'A Seoul souvenir shop shelf crowded with wooden masks, wedding ducks, carved figurines and framed craft pieces',
+      date: '2026-12-25T15:00:00+09:00',
+      displayDate: '25 December 2026',
+      readTime: '13 min read'
     }
   ];
 

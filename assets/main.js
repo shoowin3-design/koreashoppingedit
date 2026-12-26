@@ -52,6 +52,20 @@
       date: '2026-12-25T15:00:00+09:00',
       displayDate: '25 December 2026',
       readTime: '13 min read'
+    },
+    {
+      slug: 'korean-fashion-shopping-seoul-guide.html',
+      category: 'fashion',
+      categoryLabel: 'Fashion',
+      kicker: 'Fashion & size charts',
+      title: 'Korean Fashion Shopping Guide: Seongsu-dong, Hannam-dong, Hongdae, Garosugil & Size Charts',
+      shortTitle: 'Korean fashion shopping guide',
+      excerpt: 'Where Seoul actually buys clothes in 2026 — Seongsu-dong\'s label flagships, Hannam-dong\'s designer hill, Hongdae after dark, Garosu-gil\'s comeback, Myeongdong and Dongdaemun — plus Korean size 44–88 and 250 mm explained, fitting-room returns and the tax-refund rules for clothes.',
+      image: 'images/fashion-hongdae-street.webp',
+      imageAlt: 'A crowded pedestrian shopping street in Hongdae, Seoul, at dusk with clothing shops, street stalls and shoppers beneath lit signs',
+      date: '2026-12-26T09:30:00+09:00',
+      displayDate: '26 December 2026',
+      readTime: '22 min read'
     }
   ];
 

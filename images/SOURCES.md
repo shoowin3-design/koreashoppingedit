@@ -64,4 +64,17 @@ All Daiso photographs were downloaded from Wikimedia Commons, resized to a 1600 
 | `souvenir-national-museum.webp` | [File:Exterior of the National Museum of Korea in Seoul.jpg](https://commons.wikimedia.org/wiki/File:Exterior_of_the_National_Museum_of_Korea_in_Seoul.jpg) | Ethan Doyle White | CC BY-SA 4.0 |
 | `souvenir-incheon-departure.webp` | [File:Incheon International Airport Terminal 1 Departure.jpg](https://commons.wikimedia.org/wiki/File:Incheon_International_Airport_Terminal_1_Departure.jpg) | Arne Müseler | CC BY-SA 3.0 de |
 
-Note: the resized WebP files derived from CC BY-SA originals are adaptations shared under the same licence.
+## Article 4 — Korean fashion shopping guide (`fashion-*.webp`)
+
+| File | Source page (Wikimedia Commons) | Author | Licence |
+| --- | --- | --- | --- |
+| `fashion-hongdae-street.webp` | [File:20260829 마포구 홍대로드4.jpg](https://commons.wikimedia.org/wiki/File:20260829_마포구_홍대로드4.jpg) | Striker9498 | CC0 1.0 |
+| `fashion-seongsu-yeonmujang.webp` | [File:Seoul, Seongdong District, Seongsu (Yeonmujang-gil).jpg](https://commons.wikimedia.org/wiki/File:Seoul,_Seongdong_District,_Seongsu_(Yeonmujang-gil).jpg) | Dr. Thomas Liptak | CC BY-SA 4.0 |
+| `fashion-hannam-leeum.webp` | [File:Hannam-dong, where art and culture meet.jpg](https://commons.wikimedia.org/wiki/File:Hannam-dong,_where_art_and_culture_meet.jpg) | Korea.net / Korean Culture and Information Service | CC BY-SA 2.0 |
+| `fashion-garosugil-street.webp` | [File:Sinsadong Garosu-gil Road.jpg](https://commons.wikimedia.org/wiki/File:Sinsadong_Garosu-gil_Road.jpg) | IR Studio | KOGL Type 1 |
+| `fashion-myeongdong-7gil.webp` | [File:Myeongdong-7gil-2023.jpg](https://commons.wikimedia.org/wiki/File:Myeongdong-7gil-2023.jpg) | SKTakek | CC0 1.0 |
+| `fashion-dongdaemun-ddp.webp` | [File:20240601 144028 Dongdaemun Design Plaza, Seoul 08.jpg](https://commons.wikimedia.org/wiki/File:20240601_144028_Dongdaemun_Design_Plaza,_Seoul_08.jpg) | Dwxn | CC BY-SA 4.0 |
+| `fashion-dongdaemun-hanbok.webp` | [File:2020-05-01 11.37.26 hanbok store in Dongdaemun Shopping Complex.jpg](https://commons.wikimedia.org/wiki/File:2020-05-01_11.37.26_hanbok_store_in_Dongdaemun_Shopping_Complex.jpg) | Choi Kwang-mo | CC0 1.0 |
+| `fashion-shop-racks.webp` | [File:2020-08-16 things places in south korea IMG 0359.jpg](https://commons.wikimedia.org/wiki/File:2020-08-16_things_places_in_south_korea_IMG_0359.jpg) | Choi Kwang-mo | CC0 1.0 |
+
+Note: the resized WebP files derived from CC BY-SA originals are adaptations shared under the same licence. `fashion-garosugil-street.webp` is used under the Korea Open Government Licence (KOGL) Type 1. The people in `fashion-myeongdong-7gil.webp` are blurred; the other street photographs show distant, unidentifiable members of the public.

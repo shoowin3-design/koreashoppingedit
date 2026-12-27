@@ -66,6 +66,20 @@
       date: '2026-12-26T09:30:00+09:00',
       displayDate: '26 December 2026',
       readTime: '22 min read'
+    },
+    {
+      slug: 'korean-home-living-stationery-kitchenware-bedding-guide.html',
+      category: 'home-living',
+      categoryLabel: 'Home & Living',
+      kicker: 'Home & living',
+      title: 'Korean Home & Living Shopping Guide: Stationery, Tableware, Ceramics, Modal Bedding & Home Fragrance',
+      shortTitle: 'Korean home & living shopping guide',
+      excerpt: 'Where Seoul buys things for the home in 2026 — design stationery at Object, Point of View and Kyobo Hottracks, tableware at Namdaemun\'s C and D-dong arcades, ceramics in Insadong and Icheon, modal bedding at Gwangjang Market, and home fragrance at Granhand, Nonfiction and Tamburins — plus 2026 prices, packing tips, EMS rates and the tax-refund rules.',
+      image: 'images/home-icheon-ceramics-festival.webp',
+      imageAlt: 'Rows of pottery booths inside a large hall at the Icheon Ceramics Festival, with bowls, jars and teapots displayed on white tables',
+      date: '2026-12-27T09:30:00+09:00',
+      displayDate: '27 December 2026',
+      readTime: '24 min read'
     }
   ];
 

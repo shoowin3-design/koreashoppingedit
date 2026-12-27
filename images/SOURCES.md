@@ -78,3 +78,16 @@ All Daiso photographs were downloaded from Wikimedia Commons, resized to a 1600 
 | `fashion-shop-racks.webp` | [File:2020-08-16 things places in south korea IMG 0359.jpg](https://commons.wikimedia.org/wiki/File:2020-08-16_things_places_in_south_korea_IMG_0359.jpg) | Choi Kwang-mo | CC0 1.0 |
 
 Note: the resized WebP files derived from CC BY-SA originals are adaptations shared under the same licence. `fashion-garosugil-street.webp` is used under the Korea Open Government Licence (KOGL) Type 1. The people in `fashion-myeongdong-7gil.webp` are blurred; the other street photographs show distant, unidentifiable members of the public.
+
+## Article 5 — Korean home & living shopping guide (`home-*.webp`)
+
+| File | Source page (Wikimedia Commons) | Author | Licence |
+| --- | --- | --- | --- |
+| `home-icheon-ceramics-festival.webp` | [File:이천 도자기 축제 (9).jpg](https://commons.wikimedia.org/wiki/File:%EC%9D%B4%EC%B2%9C_%EB%8F%84%EC%9E%90%EA%B8%B0_%EC%B6%95%EC%A0%9C_(9).jpg) | Jocelyndurrey | CC BY-SA 4.0 |
+| `home-hottracks-stationery.webp` | [File:20150206교보핫트랙스(안양CGV)45.jpg](https://commons.wikimedia.org/wiki/File:20150206%EA%B5%90%EB%B3%B4%ED%95%AB%ED%8A%B8%EB%9E%99%EC%8A%A4(%EC%95%88%EC%96%91CGV)45.jpg) | Choi Kwang-mo | CC BY-SA 4.0 |
+| `home-namdaemun-market-alley.webp` | [File:Namdaemun Market Alley.jpg](https://commons.wikimedia.org/wiki/File:Namdaemun_Market_Alley.jpg) | Adbar | CC BY-SA 3.0 |
+| `home-seoul-porcelain-shop.webp` | [File:Porcelain Shop - Seoul.jpg](https://commons.wikimedia.org/wiki/File:Porcelain_Shop_-_Seoul.jpg) | Arthur Chapman | CC BY 2.0 |
+| `home-gwangjang-market.webp` | [File:Gwangjang Market, Seoul 01.jpg](https://commons.wikimedia.org/wiki/File:Gwangjang_Market,_Seoul_01.jpg) | Bgag | CC0 1.0 |
+| `home-bukchon-11gil.webp` | [File:Bukchon-ro 11-gil street with hanok houses at blue hour in Bukchon Hanok Village Seoul.jpg](https://commons.wikimedia.org/wiki/File:Bukchon-ro_11-gil_street_with_hanok_houses_at_blue_hour_in_Bukchon_Hanok_Village_Seoul.jpg) | Basile Morin | CC BY-SA 4.0 |
+| `home-bangsan-market.webp` | [File:방산시장 1.jpg](https://commons.wikimedia.org/wiki/File:%EB%B0%A9%EC%82%B0%EC%8B%9C%EC%9E%A5_1.jpg) | Kyimang | CC BY-SA 3.0 |
+| `home-korea-post.webp` | [File:Korea Post Jangan-dong Post Office.jpg](https://commons.wikimedia.org/wiki/File:Korea_Post_Jangan-dong_Post_Office.jpg) | Zhou Guanhuai | CC0 1.0 |

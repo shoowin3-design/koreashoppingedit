@@ -91,3 +91,20 @@ Note: the resized WebP files derived from CC BY-SA originals are adaptations sha
 | `home-bukchon-11gil.webp` | [File:Bukchon-ro 11-gil street with hanok houses at blue hour in Bukchon Hanok Village Seoul.jpg](https://commons.wikimedia.org/wiki/File:Bukchon-ro_11-gil_street_with_hanok_houses_at_blue_hour_in_Bukchon_Hanok_Village_Seoul.jpg) | Basile Morin | CC BY-SA 4.0 |
 | `home-bangsan-market.webp` | [File:방산시장 1.jpg](https://commons.wikimedia.org/wiki/File:%EB%B0%A9%EC%82%B0%EC%8B%9C%EC%9E%A5_1.jpg) | Kyimang | CC BY-SA 3.0 |
 | `home-korea-post.webp` | [File:Korea Post Jangan-dong Post Office.jpg](https://commons.wikimedia.org/wiki/File:Korea_Post_Jangan-dong_Post_Office.jpg) | Zhou Guanhuai | CC0 1.0 |
+
+## Article 6 — Daiso beauty & flagship stores guide (`beauty-*.webp`)
+
+All photographs were downloaded from Wikimedia Commons, resized to a 1600 px long edge (1200 × 1600 for portrait images) and converted to WebP. `beauty-daiso-myeongdong.webp` is a 16:9 crop (upper tower and rooftop cube sign) of a June 2026 portrait photograph; the other files are resized only.
+
+| File | Source page (Wikimedia Commons) | Author | Licence |
+| --- | --- | --- | --- |
+| `beauty-daiso-myeongdong.webp` | [File:Daiso Myeongdong, Seoul.jpg](https://commons.wikimedia.org/wiki/File:Daiso_Myeongdong,_Seoul.jpg) | Izzatfikry99 | CC BY 4.0 |
+| `beauty-daiso-busan.webp` | [File:Daiso Busan-yangjeong branch 20180403 104428.jpg](https://commons.wikimedia.org/wiki/File:Daiso_Busan-yangjeong_branch_20180403_104428.jpg) | LERK | CC BY-SA 4.0 |
+| `beauty-daiso-gunja.webp` | [File:Daiso Gunja-yeok branch 20180914 104416.jpg](https://commons.wikimedia.org/wiki/File:Daiso_Gunja-yeok_branch_20180914_104416.jpg) | LERK | CC BY-SA 4.0 |
+| `beauty-daiso-namdaemun.webp` | [File:Daiso Namdaemun-ro No.1 store.JPG](https://commons.wikimedia.org/wiki/File:Daiso_Namdaemun-ro_No.1_store.JPG) | Kirakirameister | CC BY-SA 3.0 |
+| `beauty-daiso-shelves.webp` | [File:2020-08-16 things places in south korea IMG 0048.jpg](https://commons.wikimedia.org/wiki/File:2020-08-16_things_places_in_south_korea_IMG_0048.jpg) | Choi Kwang-mo | CC0 |
+| `beauty-olive-young-myeongdong.webp` | [File:Olive Young Myeongdong.jpg](https://commons.wikimedia.org/wiki/File:Olive_Young_Myeongdong.jpg) | Sgroey | CC BY-SA 4.0 |
+| `beauty-cosmetics-shelf.webp` | [File:Korean cosmetics on a shelf.jpg](https://commons.wikimedia.org/wiki/File:Korean_cosmetics_on_a_shelf.jpg) | Teemeah | CC BY-SA 4.0 |
+| `beauty-myeongdong-street.webp` | [File:명동8길 거리 (2020.03).jpg](https://commons.wikimedia.org/wiki/File:%EB%AA%85%EB%8F%998%EA%B8%B8_%EA%B1%B0%EB%A6%AC_(2020.03).jpg) | 서울연구데이터서비스 (Seoul Research Data Service) | KOGL Type 1 |
+
+Note: the resized WebP files derived from CC BY-SA originals are adaptations shared under the same licence. `beauty-myeongdong-street.webp` is used under the Korea Open Government Licence (KOGL) Type 1. The people in `beauty-olive-young-myeongdong.webp` and `beauty-daiso-namdaemun.webp` are distant, unidentifiable members of the public; `beauty-daiso-myeongdong.webp` is the documentarian's 25 June 2026 view of the Daiso tower beside Myeongdong Station.

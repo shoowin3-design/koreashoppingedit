@@ -80,6 +80,20 @@
       date: '2026-12-27T09:30:00+09:00',
       displayDate: '27 December 2026',
       readTime: '24 min read'
+    },
+    {
+      slug: 'daiso-korea-beauty-flagship-stores-guide.html',
+      category: 'daiso',
+      categoryLabel: 'Daiso & Value',
+      kicker: 'Daiso beauty & flagships',
+      title: 'Daiso Korea Beauty & Flagship Stores Guide: Viral Skincare Finds, 12-Floor Myeongdong vs. Hongdae, Stock Checks & 2026 Rules',
+      shortTitle: 'Daiso beauty & flagship stores guide',
+      excerpt: 'Which Daiso branch has the best beauty floor, what the Daiso-only lines — VT Reedle Shot, BONCEPT, TAG, twoedit, Son & Park — really cost beside Olive Young, how to check stock on Daiso Mall, and which bottles pass the 100 ml carry-on rule in 2026.',
+      image: 'images/beauty-daiso-myeongdong.webp',
+      imageAlt: 'The rooftop Daiso cube sign on the twelve-storey Myeongdong Station building in Seoul against a cloudy sky',
+      date: '2026-12-28T09:30:00+09:00',
+      displayDate: '28 December 2026',
+      readTime: '23 min read'
     }
   ];
 

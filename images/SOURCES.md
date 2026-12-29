@@ -108,3 +108,20 @@ All photographs were downloaded from Wikimedia Commons, resized to a 1600 px lon
 | `beauty-myeongdong-street.webp` | [File:명동8길 거리 (2020.03).jpg](https://commons.wikimedia.org/wiki/File:%EB%AA%85%EB%8F%998%EA%B8%B8_%EA%B1%B0%EB%A6%AC_(2020.03).jpg) | 서울연구데이터서비스 (Seoul Research Data Service) | KOGL Type 1 |
 
 Note: the resized WebP files derived from CC BY-SA originals are adaptations shared under the same licence. `beauty-myeongdong-street.webp` is used under the Korea Open Government Licence (KOGL) Type 1. The people in `beauty-olive-young-myeongdong.webp` and `beauty-daiso-namdaemun.webp` are distant, unidentifiable members of the public; `beauty-daiso-myeongdong.webp` is the documentarian's 25 June 2026 view of the Daiso tower beside Myeongdong Station.
+
+## Article 7 — Incheon Airport tax refund step-by-step guide (`refund-*.webp`)
+
+All photographs were downloaded from Wikimedia Commons, resized to a 1600 px long edge (1200 px for portraits) and converted to WebP. `refund-t2-departure-hall.webp` is a 16:9 crop of the departure hall from a 4:3 photograph; the other files are resized only.
+
+| File | Source page (Wikimedia Commons) | Author | Licence |
+| --- | --- | --- | --- |
+| `refund-t2-departure-hall.webp` | [File:2025-10-14 17.17.07 Incheon International Airport.jpg](https://commons.wikimedia.org/wiki/File:2025-10-14_17.17.07_Incheon_International_Airport.jpg) | Choikwangmo25 | CC0 1.0 |
+| `refund-t2-kiosks.webp` | [File:인천공항T2 부가세환급기기 2024.jpg](https://commons.wikimedia.org/wiki/File:%EC%9D%B8%EC%B2%9C%EA%B3%B5%ED%95%ADT2_%EB%B6%80%EA%B0%80%EC%84%B8%ED%99%98%EA%B8%89%EA%B8%B0%EA%B8%B0_2024.jpg) | Narubaru7 | CC BY 4.0 |
+| `refund-t2-checkin-f.webp` | [File:인천공항T2 체크인F 2024.jpg](https://commons.wikimedia.org/wiki/File:%EC%9D%B8%EC%B2%9C%EA%B3%B5%ED%95%ADT2_%EC%B2%B4%ED%81%AC%EC%9D%B8F_2024.jpg) | Narubaru7 | CC BY 4.0 |
+| `refund-t2-gates.webp` | [File:인천공항T2 출국장 2024.jpg](https://commons.wikimedia.org/wiki/File:%EC%9D%B8%EC%B2%9C%EA%B3%B5%ED%95%ADT2_%EC%B6%9C%EA%B5%AD%EC%9E%A5_2024.jpg) | Narubaru7 | CC BY 4.0 |
+| `refund-t1-concourse.webp` | [File:ICN T1 Terminal.jpg](https://commons.wikimedia.org/wiki/File:ICN_T1_Terminal.jpg) | AirportTerminalGuy | CC BY 4.0 |
+| `refund-t1-hall.webp` | [File:Korea-Incheon-International-Airport-3rd-floor-1st-floor.JPG](https://commons.wikimedia.org/wiki/File:Korea-Incheon-International-Airport-3rd-floor-1st-floor.JPG) | Kanchi1979 | CC BY 2.5 |
+| `refund-gimpo-concourse.webp` | [File:Gimpo-International-concourse.JPG](https://commons.wikimedia.org/wiki/File:Gimpo-International-concourse.JPG) | Magicsgram | CC BY-SA 3.0 |
+| `refund-gimhae-hall.webp` | [File:Gimhae International Airport Departure Hall.jpg](https://commons.wikimedia.org/wiki/File:Gimhae_International_Airport_Departure_Hall.jpg) | Minseong Kim (IMKSv) | CC BY-SA 4.0 |
+
+Note: the resized WebP files derived from CC BY-SA originals (`refund-gimpo-concourse.webp`, `refund-gimhae-hall.webp`) are adaptations shared under the same licence. The travellers in `refund-t2-kiosks.webp`, `refund-t2-checkin-f.webp`, `refund-t2-gates.webp` and `refund-gimhae-hall.webp` are distant or blurred members of the public.

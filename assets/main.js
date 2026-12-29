@@ -94,6 +94,20 @@
       date: '2026-12-28T09:30:00+09:00',
       displayDate: '28 December 2026',
       readTime: '23 min read'
+    },
+    {
+      slug: 'incheon-airport-tax-refund-step-by-step-guide.html',
+      category: 'duty-free',
+      categoryLabel: 'Duty-Free & Tax',
+      kicker: 'Incheon tax refund',
+      title: 'Incheon Airport Tax Refund Step-by-Step Guide (T1 & T2): Kiosks, Customs Stamps, Liquids & Payouts (2026)',
+      shortTitle: 'Incheon Airport tax refund guide',
+      excerpt: 'Where the tax-refund kiosks and customs desks are in Incheon Terminal 1 and Terminal 2, how immediate and general refunds differ in 2026, the checked-bag and carry-on routes, payout in cash, card, Alipay or WeChat Pay, and how the 100 ml liquid rule changes the order of the day.',
+      image: 'images/refund-t2-departure-hall.webp',
+      imageAlt: 'Travellers with luggage in the bright departure hall of Incheon International Airport Terminal 2, with indoor trees and check-in counters',
+      date: '2026-12-29T09:30:00+09:00',
+      displayDate: '29 December 2026',
+      readTime: '23 min read'
     }
   ];
 

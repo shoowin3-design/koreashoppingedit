@@ -125,3 +125,20 @@ All photographs were downloaded from Wikimedia Commons, resized to a 1600 px lon
 | `refund-gimhae-hall.webp` | [File:Gimhae International Airport Departure Hall.jpg](https://commons.wikimedia.org/wiki/File:Gimhae_International_Airport_Departure_Hall.jpg) | Minseong Kim (IMKSv) | CC BY-SA 4.0 |
 
 Note: the resized WebP files derived from CC BY-SA originals (`refund-gimpo-concourse.webp`, `refund-gimhae-hall.webp`) are adaptations shared under the same licence. The travellers in `refund-t2-kiosks.webp`, `refund-t2-checkin-f.webp`, `refund-t2-gates.webp` and `refund-gimhae-hall.webp` are distant or blurred members of the public.
+
+## Article 8 — Korean supermarket snacks, ramyeon & food souvenirs guide (`snack-*.webp`)
+
+All photographs were downloaded from Wikimedia Commons, resized to a 1600 px long edge and converted to WebP; the cover was cropped to 16:9 from the top of the original. No watermarks, no close-up faces. `snack-emart-exterior.webp` and `snack-homeplus-exterior.webp` are CC BY-SA images, so the resized WebP files are adaptations shared under the same licence.
+
+| File | Source page (Wikimedia Commons) | Author | Licence |
+| --- | --- | --- | --- |
+| `snack-ramen-shelf.webp` | [File:Instant ramen shelf in a supermarket in South Korea.jpg](https://commons.wikimedia.org/wiki/File:Instant_ramen_shelf_in_a_supermarket_in_South_Korea.jpg) | FriedC | CC0 |
+| `snack-cup-ramyeon-7eleven.webp` | [File:2020-03-27 10.15.13 세븐일레븐 원주은행점 컵라면.jpg](https://commons.wikimedia.org/wiki/File:2020-03-27_10.15.13_%EC%84%B8%EB%B8%90%EC%9D%BC%EB%A0%88%EB%B8%90_%EC%9B%90%EC%A3%BC%EC%9D%80%ED%96%89%EC%A0%90_%EC%BB%B5%EB%9D%BC%EB%A9%B4.jpg) | Choi Kwang-mo | CC0 |
+| `snack-ramyeon-store-hongdae.webp` | [File:24 hours Ramyeon Ramen convenience store (South Korea).jpg](https://commons.wikimedia.org/wiki/File:24_hours_Ramyeon_Ramen_convenience_store_(South_Korea).jpg) | lazy fri13th | CC BY 2.0 |
+| `snack-supermarket-aisle.webp` | [File:2020-08-24 things places in south korea IMG 1185.jpg](https://commons.wikimedia.org/wiki/File:2020-08-24_things_places_in_south_korea_IMG_1185.jpg) | Choi Kwang-mo | CC0 |
+| `snack-seoul-station-lotte.webp` | [File:서울역전경 2024.jpg](https://commons.wikimedia.org/wiki/File:%EC%84%9C%EC%9A%B8%EC%97%AD%EC%A0%84%EA%B2%BD_2024.jpg) | Narubaru7 | CC BY 4.0 |
+| `snack-emart-exterior.webp` | [File:E-mart Gwangju branch 20190521 102824.jpg](https://commons.wikimedia.org/wiki/File:E-mart_Gwangju_branch_20190521_102824.jpg) | LERK | CC BY-SA 4.0 |
+| `snack-homeplus-exterior.webp` | [File:Homeplus Dongdaemun branch 20181122 110526.jpg](https://commons.wikimedia.org/wiki/File:Homeplus_Dongdaemun_branch_20181122_110526.jpg) | LERK | CC BY-SA 4.0 |
+| `snack-pepero-sticks.webp` | [File:Lotte pepero original chocolate flavored biscuit sticks.jpg](https://commons.wikimedia.org/wiki/File:Lotte_pepero_original_chocolate_flavored_biscuit_sticks.jpg) | Fumikas Sagisavas | CC0 |
+
+Note: `snack-emart-exterior.webp` and `snack-homeplus-exterior.webp` are adaptations (resized, converted) of CC BY-SA 4.0 originals and are shared under CC BY-SA 4.0. The signage and distant pedestrians in the store and street photographs are incidental.

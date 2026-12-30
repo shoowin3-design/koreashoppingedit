@@ -108,6 +108,20 @@
       date: '2026-12-29T09:30:00+09:00',
       displayDate: '29 December 2026',
       readTime: '23 min read'
+    },
+    {
+      slug: 'korean-supermarket-snacks-ramyeon-souvenirs-guide.html',
+      category: 'souvenirs',
+      categoryLabel: 'Souvenirs',
+      kicker: 'Supermarket snacks & ramyeon',
+      title: 'Korean Supermarket Snacks, Ramyeon & Food Souvenirs Guide: Lotte Mart vs. Emart vs. Homeplus, Must-Buy Treats, Packing & Customs (2026)',
+      shortTitle: 'Supermarket snacks & ramyeon guide',
+      excerpt: 'How Lotte Mart, Emart, Homeplus and convenience stores compare in 2026 — closing days, tax refunds and box packing — plus the snacks and ramyeon worth buying at 2026 shelf prices and the customs rules for the soup sachet.',
+      image: 'images/snack-ramen-shelf.webp',
+      imageAlt: 'Shelves of Korean instant ramyeon packets in a supermarket under an orange sign reading Ramen in Korean, English, Chinese and Japanese',
+      date: '2026-12-30T09:30:00+09:00',
+      displayDate: '30 December 2026',
+      readTime: '24 min read'
     }
   ];
 

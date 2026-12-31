@@ -122,6 +122,20 @@
       date: '2026-12-30T09:30:00+09:00',
       displayDate: '30 December 2026',
       readTime: '24 min read'
+    },
+    {
+      slug: 'korean-underground-shopping-malls-dongdaemun-outlets-guide.html',
+      category: 'fashion',
+      categoryLabel: 'Fashion',
+      kicker: 'Underground malls & outlets',
+      title: 'Korean Underground Shopping Malls, Dongdaemun Night Market & Outlets Guide: Goto Mall, Gangnam, Wholesale Hours, Cash vs. Card & Sizing (2026)',
+      shortTitle: 'Underground malls, Dongdaemun & outlets guide',
+      excerpt: 'How Seoul\'s underground arcades really work in 2026 — Goto Mall\'s 620 shops, Gangnam Station, Myeongdong and COEX — plus Dongdaemun\'s retail malls vs. the 8 p.m.–5 a.m. wholesale trade, which nights are closed, outlet hours at Mario, Hyundai Gimpo and Paju, and the cash-vs-card and sizing rules stalls live by.',
+      image: 'images/mall-goto-midnight.webp',
+      imageAlt: 'A long, empty corridor in Seoul\'s Goto Mall underground shopping arcade at midnight, every shop shuttered and the polished floor reflecting the ceiling lights',
+      date: '2026-12-31T09:30:00+09:00',
+      displayDate: '31 December 2026',
+      readTime: '26 min read'
     }
   ];
 

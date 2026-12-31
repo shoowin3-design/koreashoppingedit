@@ -142,3 +142,21 @@ All photographs were downloaded from Wikimedia Commons, resized to a 1600 px lon
 | `snack-pepero-sticks.webp` | [File:Lotte pepero original chocolate flavored biscuit sticks.jpg](https://commons.wikimedia.org/wiki/File:Lotte_pepero_original_chocolate_flavored_biscuit_sticks.jpg) | Fumikas Sagisavas | CC0 |
 
 Note: `snack-emart-exterior.webp` and `snack-homeplus-exterior.webp` are adaptations (resized, converted) of CC BY-SA 4.0 originals and are shared under CC BY-SA 4.0. The signage and distant pedestrians in the store and street photographs are incidental.
+
+
+## Article 9 — Korean underground shopping malls, Dongdaemun & outlets guide (`mall-*.webp`)
+
+All photographs were downloaded from Wikimedia Commons, resized to a 1600 px long edge (portrait images 900 × 1600) and converted to WebP; `mall-dongdaemun-pyounghwa.webp` was converted from a 1920 px Wikimedia thumbnail. No watermarks, no close-up faces. `mall-goto-midnight.webp`, `mall-goto-shutters.webp`, `mall-geumnam-arcade.webp`, `mall-dongdaemun-doota.webp`, `mall-dongdaemun-pyounghwa.webp` and `mall-hyundai-outlet-gimpo.webp` are CC BY-SA images, so the resized WebP files are adaptations shared under the same licence. `mall-dongdaemun-ddp-night.webp` is CC BY 2.0.
+
+| File | Source page (Wikimedia Commons) | Author | Licence |
+| --- | --- | --- | --- |
+| `mall-goto-midnight.webp` | [File:Gotomall Underground Shopping Mall at Midnight.jpg](https://commons.wikimedia.org/wiki/File:Gotomall_Underground_Shopping_Mall_at_Midnight.jpg) | Tildin Han | CC BY-SA 4.0 |
+| `mall-goto-shutters.webp` | [File:Gotomall Underground Shopping Mall at Midnight 2.jpg](https://commons.wikimedia.org/wiki/File:Gotomall_Underground_Shopping_Mall_at_Midnight_2.jpg) | Tildin Han | CC BY-SA 4.0 |
+| `mall-geumnam-arcade.webp` | [File:금남로 지하상가.jpg](https://commons.wikimedia.org/wiki/File:%EA%B8%88%EB%82%A8%EB%A1%9C_%EC%A7%80%ED%95%98%EC%83%81%EA%B0%80.jpg) | Kimge2020 | CC BY-SA 4.0 |
+| `mall-coex-interior.webp` | [File:20250705 코엑스몰 내부 4.jpg](https://commons.wikimedia.org/wiki/File:20250705_%EC%BD%94%EC%97%91%EC%8A%A4%EB%AA%B0_%EB%82%B4%EB%B6%80_4.jpg) | Striker9498 | CC0 |
+| `mall-dongdaemun-ddp-night.webp` | [File:Dongdaemun Design Plaza at night, Seoul, Korea.jpg](https://commons.wikimedia.org/wiki/File:Dongdaemun_Design_Plaza_at_night,_Seoul,_Korea.jpg) | Eugene Lim | CC BY 2.0 |
+| `mall-dongdaemun-doota.webp` | [File:Buildings of the Doota Mall near Dongdaemun Market.jpg](https://commons.wikimedia.org/wiki/File:Buildings_of_the_Doota_Mall_near_Dongdaemun_Market.jpg) | Dquai | CC BY-SA 4.0 |
+| `mall-dongdaemun-pyounghwa.webp` | [File:Pyoung Hwa Fashion Plaza, Seoul 2020-02-01.jpg](https://commons.wikimedia.org/wiki/File:Pyoung_Hwa_Fashion_Plaza,_Seoul_2020-02-01.jpg) | Stck w | CC BY-SA 4.0 |
+| `mall-hyundai-outlet-gimpo.webp` | [File:Hyundai premium outlet.jpg](https://commons.wikimedia.org/wiki/File:Hyundai_premium_outlet.jpg) | pkh409 | CC BY-SA 4.0 |
+
+Note: `mall-geumnam-arcade.webp` shows the Geumnam-ro Underground Shopping Center in Gwangju (used illustratively for Seoul's city-run arcades); `mall-coex-interior.webp` shows an Olive Young storefront and signs to Parnas Mall and COEX at Samseong Station, with shoppers seen from behind or at a distance; the people in the outlet and night photographs are distant and unidentifiable.

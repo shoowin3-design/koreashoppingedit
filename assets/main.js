@@ -136,6 +136,20 @@
       date: '2026-12-31T09:30:00+09:00',
       displayDate: '31 December 2026',
       readTime: '26 min read'
+    },
+    {
+      slug: 'korean-rice-cookers-kitchen-appliances-guide.html',
+      category: 'home-living',
+      categoryLabel: 'Home & Living',
+      kicker: 'Rice cookers & kitchen electrics',
+      title: 'Korean Rice Cookers & Kitchen Appliances Guide: Cuckoo vs. Cuchen, 220V vs. 110V, Transformers, Customs & Baggage (2027)',
+      shortTitle: 'Korean rice cookers & kitchen appliances guide',
+      excerpt: 'Cuckoo and Cuchen compared with prices read in December 2026 — 3-, 6- and 10-serving IH pressure cookers from ₩59,600 to ₩469,000, the 220V/60Hz problem, step-up transformer sizing, the 120V export models, where to buy in Seoul and at Yongsan ETLand, tax refunds, airline baggage and customs.',
+      image: 'images/kitchen-cuckoo-display.webp',
+      imageAlt: 'A Cuckoo rice cooker display in a Korean department store with black and copper pressure cookers on lit shelves and a price tag of 358,000 won',
+      date: '2027-01-01T09:30:00+09:00',
+      displayDate: '1 January 2027',
+      readTime: '26 min read'
     }
   ];
 

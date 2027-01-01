@@ -160,3 +160,21 @@ All photographs were downloaded from Wikimedia Commons, resized to a 1600 px lon
 | `mall-hyundai-outlet-gimpo.webp` | [File:Hyundai premium outlet.jpg](https://commons.wikimedia.org/wiki/File:Hyundai_premium_outlet.jpg) | pkh409 | CC BY-SA 4.0 |
 
 Note: `mall-geumnam-arcade.webp` shows the Geumnam-ro Underground Shopping Center in Gwangju (used illustratively for Seoul's city-run arcades); `mall-coex-interior.webp` shows an Olive Young storefront and signs to Parnas Mall and COEX at Samseong Station, with shoppers seen from behind or at a distance; the people in the outlet and night photographs are distant and unidentifiable.
+
+
+## Article 10 — Korean rice cookers & kitchen appliances guide (`kitchen-*.webp`)
+
+All photographs were downloaded from Wikimedia Commons and converted to WebP; `kitchen-cuckoo-display.webp` was cropped to 16:9 (1600 × 900), `kitchen-cuckoo-open.webp`, `kitchen-kimchi-fridge.webp`, `kitchen-himart-juan.webp` and `kitchen-yongsan-etland.webp` were cropped to 9:16 (900 × 1600), and the rest resized to a 1600 px long edge. No watermarks, no close-up faces. The five CC BY and CC BY-SA files are adaptations (resized, cropped, converted) shared under the same licence.
+
+| File | Source page (Wikimedia Commons) | Author | Licence |
+| --- | --- | --- | --- |
+| `kitchen-cuckoo-display.webp` | [File:2020-03-27 13.50.55 CUCKOO rice cooker.jpg](https://commons.wikimedia.org/wiki/File:2020-03-27_13.50.55_CUCKOO_rice_cooker.jpg) | Choi Kwang-mo | CC0 1.0 |
+| `kitchen-cuckoo-open.webp` | [File:20151008 최광모 SONY DSC-RX10 DSC03777 20151024.JPG](https://commons.wikimedia.org/wiki/File:20151008_%EC%B5%9C%EA%B4%91%EB%AA%A8_SONY_DSC-RX10_DSC03777_20151024.JPG) | Choi Kwang-mo (최광모) | CC0 1.0 |
+| `kitchen-kimchi-fridge.webp` | [File:Kimchi refrigerator3.jpg](https://commons.wikimedia.org/wiki/File:Kimchi_refrigerator3.jpg) | Jose Gabriel Marcelino | CC BY 2.0 |
+| `kitchen-lg-dios-induction.webp` | [File:‘돌풍’ LG 디오스 전기레인지 2분기 판매량 전년 대비 2.5배.jpg](https://commons.wikimedia.org/wiki/File:%E2%80%98%EB%8F%8C%ED%92%8D%E2%80%99_LG_%EB%94%94%EC%98%A4%EC%8A%A4_%EC%A0%84%EA%B8%B0%EB%A0%88%EC%9D%B8%EC%A7%80_2%EB%B6%84%EA%B8%B0_%ED%8C%90%EB%A7%A4%EB%9F%89_%EC%A0%84%EB%85%84_%EB%8C%80%EB%B9%84_2.5%EB%B0%B0.jpg) | LG Electronics | CC BY 2.0 |
+| `kitchen-hotel-kettle.webp` | [File:2020-08-16 things places in south korea IMG 0300.jpg](https://commons.wikimedia.org/wiki/File:2020-08-16_things_places_in_south_korea_IMG_0300.jpg) | Choi Kwang-mo | CC0 1.0 |
+| `kitchen-himart-juan.webp` | [File:인주대로 승기사거리 하이마트 전경 2025.jpg](https://commons.wikimedia.org/wiki/File:%EC%9D%B8%EC%A3%BC%EB%8C%80%EB%A1%9C_%EC%8A%B9%EA%B8%B0%EC%82%AC%EA%B1%B0%EB%A6%AC_%ED%95%98%EC%9D%B4%EB%A7%88%ED%8A%B8_%EC%A0%84%EA%B2%BD_2025.jpg) | Narubaru7 | CC BY 4.0 |
+| `kitchen-yongsan-etland.webp` | [File:20150127용산전자랜드129.jpg](https://commons.wikimedia.org/wiki/File:20150127%EC%9A%A9%EC%82%B0%EC%A0%84%EC%9E%90%EB%9E%9C%EB%93%9C129.jpg) | Choi Kwang-mo (최광모) | CC BY-SA 4.0 |
+| `kitchen-yongsan-arcade.webp` | [File:20150127용산전자상가128.jpg](https://commons.wikimedia.org/wiki/File:20150127%EC%9A%A9%EC%82%B0%EC%A0%84%EC%9E%90%EC%83%81%EA%B0%80128.jpg) | Choi Kwang-mo (최광모) | CC BY-SA 4.0 |
+
+Note: `kitchen-cuckoo-display.webp` shows a Cuckoo retail display at Lotte Department Store Bundang (March 2020) with a ₩358,000 shelf tag; `kitchen-cuckoo-open.webp` shows a Cuckoo CRP-P1010FD pressure cooker (2015, MADE IN KOREA); `kitchen-kimchi-fridge.webp` shows an LG kimchi refrigerator drawer in a Korean home (2010); `kitchen-lg-dios-induction.webp` is an LG Electronics press image of a DIOS induction cooktop (2018); `kitchen-hotel-kettle.webp` shows a Korean hotel-room kettle with a Type F wall socket (2020); `kitchen-himart-juan.webp` shows the Lotte Hi-Mart Juan branch, Incheon (May 2025); `kitchen-yongsan-etland.webp` shows the Yongsan ETLand building with an LG DIOS kimchi refrigerator billboard and a distant pedestrian (January 2015); `kitchen-yongsan-arcade.webp` shows a covered arcade of the Yongsan electronics district with a distant figure (January 2015).

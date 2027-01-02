@@ -178,3 +178,21 @@ All photographs were downloaded from Wikimedia Commons and converted to WebP; `k
 | `kitchen-yongsan-arcade.webp` | [File:20150127용산전자상가128.jpg](https://commons.wikimedia.org/wiki/File:20150127%EC%9A%A9%EC%82%B0%EC%A0%84%EC%9E%90%EC%83%81%EA%B0%80128.jpg) | Choi Kwang-mo (최광모) | CC BY-SA 4.0 |
 
 Note: `kitchen-cuckoo-display.webp` shows a Cuckoo retail display at Lotte Department Store Bundang (March 2020) with a ₩358,000 shelf tag; `kitchen-cuckoo-open.webp` shows a Cuckoo CRP-P1010FD pressure cooker (2015, MADE IN KOREA); `kitchen-kimchi-fridge.webp` shows an LG kimchi refrigerator drawer in a Korean home (2010); `kitchen-lg-dios-induction.webp` is an LG Electronics press image of a DIOS induction cooktop (2018); `kitchen-hotel-kettle.webp` shows a Korean hotel-room kettle with a Type F wall socket (2020); `kitchen-himart-juan.webp` shows the Lotte Hi-Mart Juan branch, Incheon (May 2025); `kitchen-yongsan-etland.webp` shows the Yongsan ETLand building with an LG DIOS kimchi refrigerator billboard and a distant pedestrian (January 2015); `kitchen-yongsan-arcade.webp` shows a covered arcade of the Yongsan electronics district with a distant figure (January 2015).
+
+
+## Article 11 — Daiso travel, packing, stationery & apartment-setup guide (`pack-*.webp`)
+
+All photographs were downloaded from Wikimedia Commons as CC0 files by Choi Kwang-mo and Matthieu Ricard, resized to 1600 px wide and converted to WebP. `pack-neck-pillows.webp` and `pack-store-aisle.webp` are 16:9 crops (1600 × 900); the other six are 1600 × 1200. No watermarks, no close-up faces.
+
+| File | Source page (Wikimedia Commons) | Author | Licence |
+| --- | --- | --- | --- |
+| `pack-neck-pillows.webp` | [File:2020-08-16 things places in south korea IMG 0053.jpg](https://commons.wikimedia.org/wiki/File:2020-08-16_things_places_in_south_korea_IMG_0053.jpg) | Choi Kwang-mo | CC0 1.0 |
+| `pack-store-aisle.webp` | [File:2020-03-29 17.07.35 다이소 원주무실점.jpg](https://commons.wikimedia.org/wiki/File:2020-03-29_17.07.35_%EB%8B%A4%EC%9D%B4%EC%86%8C_%EC%9B%90%EC%A3%BC%EB%AC%B4%EC%8B%A4%EC%A0%90.jpg) | Choi Kwang-mo | CC0 1.0 |
+| `pack-cables.webp` | [File:2020-04-02 20.18.24 다이소 원주단구점.jpg](https://commons.wikimedia.org/wiki/File:2020-04-02_20.18.24_%EB%8B%A4%EC%9D%B4%EC%86%8C_%EC%9B%90%EC%A3%BC%EB%8B%A8%EA%B5%AC%EC%A0%90.jpg) | Choi Kwang-mo | CC0 1.0 |
+| `pack-stationery-floor.webp` | [File:2020-03-17 21.40.13 다이소 원주단구점.jpg](https://commons.wikimedia.org/wiki/File:2020-03-17_21.40.13_%EB%8B%A4%EC%9D%B4%EC%86%8C_%EC%9B%90%EC%A3%BC%EB%8B%A8%EA%B5%AC%EC%A0%90.jpg) | MatthieuRicard | CC0 1.0 |
+| `pack-laundry-nets.webp` | [File:2020-04-03 14.01.37 다이소 원주단구점 세탁망.jpg](https://commons.wikimedia.org/wiki/File:2020-04-03_14.01.37_%EB%8B%A4%EC%9D%B4%EC%86%8C_%EC%9B%90%EC%A3%BC%EB%8B%A8%EA%B5%AC%EC%A0%90_%EC%84%B8%ED%83%81%EB%A7%9D.jpg) | Choi Kwang-mo | CC0 1.0 |
+| `pack-storage-baskets.webp` | [File:2020-08-16 things places in south korea IMG 0067.jpg](https://commons.wikimedia.org/wiki/File:2020-08-16_things_places_in_south_korea_IMG_0067.jpg) | Choi Kwang-mo | CC0 1.0 |
+| `pack-food-containers.webp` | [File:2020-04-02 20.21.53 다이소 원주단구점.jpg](https://commons.wikimedia.org/wiki/File:2020-04-02_20.21.53_%EB%8B%A4%EC%9D%B4%EC%86%8C_%EC%9B%90%EC%A3%BC%EB%8B%A8%EA%B5%AC%EC%A0%90.jpg) | Choi Kwang-mo | CC0 1.0 |
+| `pack-bath-mats.webp` | [File:2020-08-16 things places in south korea IMG 0057.jpg](https://commons.wikimedia.org/wiki/File:2020-08-16_things_places_in_south_korea_IMG_0057.jpg) | Choi Kwang-mo | CC0 1.0 |
+
+Note: all eight are CC0 and need no attribution; credit is given in each caption. They show the Wonju Musil and Wonju Dangu branches in 2020 — ordinary store shelves and floor signage, used illustratively for the product categories and 2026–27 prices discussed in the article. `pack-store-aisle.webp` shows shoppers at a distance inside the store.

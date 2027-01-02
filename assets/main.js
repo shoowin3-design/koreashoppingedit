@@ -150,6 +150,20 @@
       date: '2027-01-01T09:30:00+09:00',
       displayDate: '1 January 2027',
       readTime: '26 min read'
+    },
+    {
+      slug: 'daiso-korea-travel-packing-stationery-apartment-setup-guide.html',
+      category: 'daiso',
+      categoryLabel: 'Daiso & Value',
+      kicker: 'Daiso travel, packing & apartment finds',
+      title: 'Daiso Korea Travel, Packing, Stationery & Apartment-Setup Finds (Plus Artbox, Butter & Modern House Alternatives)',
+      shortTitle: 'Daiso travel, packing & apartment finds guide',
+      excerpt: 'Daiso for a carry-on and a first Korean flat — travel bottles that pass the 100 ml rule, compression bags, adapters and cables, laundry nets, towels, food containers, sticker diaries and gift wrap at 2026–27 prices, plus how Daiso compares with Artbox, Butter and Modern House.',
+      image: 'images/pack-neck-pillows.webp',
+      imageAlt: 'Travel neck pillows in brown, pink, striped, yellow and navy hanging on a Daiso shelf with 3,000- and 5,000-won price tags',
+      date: '2027-01-02T09:30:00+09:00',
+      displayDate: '2 January 2027',
+      readTime: '27 min read'
     }
   ];
 
